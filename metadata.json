@@ -1,0 +1,6 @@
+{
+  "name": "Producer Stream OS",
+  "description": "Professional live stream asset ecosystem and dynamic broadcast control system for music producers, featuring unified YouTube/Twitch chat, Web MIDI OBS hardware mapping, and zero-DPC-latency overlays.",
+  "requestFramePermissions": ["midi"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
